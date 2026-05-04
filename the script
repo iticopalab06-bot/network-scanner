@@ -1,0 +1,5 @@
+import requests
+
+target = input("Enter target URL: ")
+response = requests.get(target)
+print(f"Status Code: {response.status_code}")
